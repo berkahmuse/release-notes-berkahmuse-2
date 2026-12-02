@@ -1,5 +1,6 @@
 # Release Notes From Real Life — @berkahmuse-2
 
+[![make.fun · u-mgwals-release-notes-from-real-life-d5b2f040](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
 [![Rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/berkahmuse/release-notes-berkahmuse-2/rank.svg)](https://make.fun/c/u-mgwals-release-notes-from-real-life-d5b2f040)
 [![Reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/berkahmuse/release-notes-berkahmuse-2/reward.svg)](https://make.fun/c/u-mgwals-release-notes-from-real-life-d5b2f040)
 
