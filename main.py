@@ -16,6 +16,9 @@ ENTRY = (
 
 
 def main() -> None:
+    # Self-enforce the competition gate: one line, 1-160 characters.
+    if not (1 <= len(ENTRY) <= 160) or "\n" in ENTRY or not ENTRY.strip():
+        raise SystemExit(f"entry length {len(ENTRY)} out of range 1-160 or not one line")
     out_dir = os.environ.get("MF_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
